@@ -1,0 +1,30 @@
+# Secrets (only the empty template .env.example is shared)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# User data: uploaded documents and the database
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.pyc
+.venv*/
+.venv
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Local editor / tool settings
+.claude/
+.vscode/
+
+.DS_Store
+*.log
